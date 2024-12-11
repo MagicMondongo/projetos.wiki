@@ -19,6 +19,14 @@ psvm = public static void main (String[] args) {
 	}
 }
 
-Jlabel = ao que aparece escrito no visor
-JTextField = aba para digitar
-Nomear Jpanel em MainPanel
+JPanel: Painel básico que pode conter outros componentes.
+JButton: Botões interativos.
+JLabel: Rótulos de texto (não interativos).
+JTextField: Campo de texto para entrada de dados.
+JPasswordField: Campo de senha, similar ao JTextField, mas oculta os caracteres.
+JComboBox: Caixa de combinação (dropdown) para selecionar opções.
+JList: Lista de itens.
+JCheckBox: Caixa de seleção.
+JRadioButton: Botões de rádio (botões de seleção única).
+JTextArea: Área de texto para múltiplas linhas.
+JScrollPane: Permite rolar conteúdos dentro de um painel.
